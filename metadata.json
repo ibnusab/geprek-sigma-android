@@ -1,0 +1,6 @@
+{
+  "name": "Geprek Sigma",
+  "description": "Sistem Informasi Pemesanan Ayam Geprek Berbasis Android untuk UMKM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
